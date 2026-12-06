@@ -45,6 +45,24 @@ export const featuredProject = {
   ],
 } as const
 
+export const ctvoraProject = {
+  name: 'CTVORA BUSINESS',
+  displayName: 'CTVORA Business',
+  category: 'Retail Management / SaaS Application',
+  url: 'https://ctvora-business.pages.dev/',
+  urlLabel: 'ctvora-business.pages.dev',
+  description: 'CTVORA Business is a retail management SaaS application built for grocery supermarkets and independent stores. It brings products, inventory, sales, purchases, customers, suppliers, staff and multi-branch operations together in one place.',
+  desktopImage: '/images/ctvora-business-showcase.png.png',
+  stack: ['React', 'Vite', 'Supabase', 'Cloudflare Pages'],
+  features: [
+    'Product catalogue, barcode scanning and inventory management',
+    'Point of sale, sales tracking and purchase management',
+    'Batch tracking, expiry monitoring and FEFO stock handling',
+    'Customer and supplier management, Khata and business reports',
+    'Staff access controls and multi-branch inventory management',
+  ],
+} as const
+
 export const services = [
   {
     index: '01',
